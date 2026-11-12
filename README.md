@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Binary Search
 |  |
