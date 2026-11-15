@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Binary Search
@@ -29,5 +31,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 <!---LeetCode Topics End-->
