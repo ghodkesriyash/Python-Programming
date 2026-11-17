@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Math
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3364-minimum-positive-sum-subarray) |
+## Two Pointers
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
