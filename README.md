@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3364-minimum-positive-sum-subarray) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
+| [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
 ## Binary Search
 |  |
 | ------- |
@@ -58,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Enumeration
+|  |
+| ------- |
+| [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
 <!---LeetCode Topics End-->
