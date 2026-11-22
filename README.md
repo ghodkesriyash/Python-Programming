@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3364-minimum-positive-sum-subarray) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
+| [4103-remove-elements-by-type-and-color](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4103-remove-elements-by-type-and-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Stack
+|  |
+| ------- |
+| [4103-remove-elements-by-type-and-color](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4103-remove-elements-by-type-and-color) |
 <!---LeetCode Topics End-->
