@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
 |  |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
 | [4103-remove-elements-by-type-and-color](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4103-remove-elements-by-type-and-color) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3364-minimum-positive-sum-subarray) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Two Pointers
 |  |
 | ------- |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
 ## Sorting
 |  |
@@ -86,4 +90,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1352-product-of-the-last-k-numbers) |
+## Number Theory
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
