@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
+| [4054-count-shadow-pairs-i](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4054-count-shadow-pairs-i) |
 | [4103-remove-elements-by-type-and-color](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4103-remove-elements-by-type-and-color) |
 ## Binary Search
 |  |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [4054-count-shadow-pairs-i](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4054-count-shadow-pairs-i) |
 | [4103-remove-elements-by-type-and-color](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4103-remove-elements-by-type-and-color) |
 ## Design
 |  |
@@ -94,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
+## Monotonic Stack
+|  |
+| ------- |
+| [4054-count-shadow-pairs-i](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4054-count-shadow-pairs-i) |
 <!---LeetCode Topics End-->
