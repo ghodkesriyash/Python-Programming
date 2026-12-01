@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 ## Prefix Sum
 |  |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Monotonic Stack
 |  |
@@ -112,4 +115,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
