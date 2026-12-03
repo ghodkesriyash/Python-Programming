@@ -135,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1201-ugly-number-iii) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
