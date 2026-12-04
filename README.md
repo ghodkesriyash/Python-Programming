@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
