@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Greedy
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4008-minimum-initial-strength-to-defeat-all-monsters) |
 | [4024-nearest-available-drone](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4024-nearest-available-drone) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4054-count-shadow-pairs-i](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4054-count-shadow-pairs-i) |
 | [4103-remove-elements-by-type-and-color](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/4103-remove-elements-by-type-and-color) |
 ## Binary Search
