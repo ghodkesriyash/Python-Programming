@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3364-minimum-positive-sum-subarray) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3360-stone-removal-game) |
 ## Sliding Window
 |  |
@@ -143,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0175-combine-two-tables) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
