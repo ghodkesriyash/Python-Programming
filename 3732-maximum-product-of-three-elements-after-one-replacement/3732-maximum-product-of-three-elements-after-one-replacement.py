@@ -1,5 +1,12 @@
+
+
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        abs_nums = sorted([abs(n) for n in nums], reverse = True)
-        a, b = abs_nums[0], abs_nums[1]
-        return abs(a * b) * 100000
+        m1 = m2 = 0  # largest and second largest absolute values
+        for n in nums:
+            a = abs(n)
+            if a > m1:
+                m1, m2 = a, m1
+            elif a > m2:
+                m2 = a
+        return m1 * m2 * 100000
