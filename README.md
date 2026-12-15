@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -159,5 +160,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
