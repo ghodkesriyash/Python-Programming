@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0338-counting-bits) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -172,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/1992-find-all-groups-of-farmland) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/ghodkesriyash/https-github.com-ghodkesriyash-Python-Programming/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
