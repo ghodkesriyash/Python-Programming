@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "hash-table",
-    "name": "Hash Table"
+    "name": "Hash Table",
+    "tagId": "6"
   },
-  "updatedAt": "2026-12-22T09:55:02.871Z",
-  "problems": []
+  "updatedAt": "2026-12-22T09:55:01.181Z",
+  "problems": [
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.py",
+          "path": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.py",
+          "sha": "a12d4d7ef84e915a74640c9df36e64243d9db6be",
+          "lastSyncedAt": "2026-12-22T09:55:01.181Z"
+        }
+      ]
+    }
+  ]
 }
