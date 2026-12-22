@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-22T09:55:42.221Z",
+  "updatedAt": "2026-12-22T09:56:22.358Z",
   "problems": [
     {
       "frontendId": "3545",
@@ -17,6 +17,14 @@
       "folderPath": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/",
       "readmePath": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
       "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters-best.py",
+          "path": "LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters-best.py",
+          "sha": "a12d4d7ef84e915a74640c9df36e64243d9db6be",
+          "lastSyncedAt": "2026-12-22T09:56:22.358Z"
+        },
         {
           "language": "Python3",
           "extension": ".py",
