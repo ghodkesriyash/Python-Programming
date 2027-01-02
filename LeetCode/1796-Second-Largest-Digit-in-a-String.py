@@ -1,4 +1,4 @@
 class Solution:
     def secondHighest(self, s: str) -> int:
-        l = sorted(set(int(x) for x in s if x.isdigit()))
-        return l[-2] if len(l) >= 2 else -1
+        l = [int(d) for d in "9876543210" if d in s]
+        return l[1] if len(l) > 1 else -1
